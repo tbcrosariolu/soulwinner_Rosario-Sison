@@ -1,6 +1,6 @@
 # Soulwinner — Rosario & Sison Map
 
-**Version 1.1.0**
+**Version 1.2.0**
 
 A phone-friendly visitation map for soulwinners. Drop pins on a map, record who you visited and how it went, keep Bible studies, prayer requests and finances in one place, and carry on working even when the signal is weak. All records stay **on your own phone, locked with your own passphrase**.
 
@@ -20,7 +20,7 @@ Most barangay borders (51 of 61) were traced from outline images, so they are cl
 1. [Features](#features)
 2. [First-time setup](#first-time-setup)
 3. [Daily use](#daily-use)
-4. [Households: several names under one pin](#households-several-names-under-one-pin)
+4. [Individuals and families under one pin](#individuals-and-families-under-one-pin)
 5. [Showing and hiding pins](#showing-and-hiding-pins)
 6. [Backups and restoring](#backups-and-restoring)
 7. [Passphrase and recovery code](#passphrase-and-recovery-code)
@@ -44,7 +44,7 @@ Most barangay borders (51 of 61) were traced from outline images, so they are cl
 - Drop a pin anywhere, or tap a house outline
 - Status: **Done**, **Follow-up**, **Not home**, **Hostile**, each with its own colour
 - Name(s), date, notes and area or address
-- **Several names under one pin** for a household, apartment or condo
+- **Individuals and families under one pin**: a family has its own family name and members, for apartments, compounds and towers
 - Photos per pin (camera or gallery), with captions and a Street View link
 - "Add person (no pin yet)", then place the pin on the map later
 - Today's visits list, All Records with search, and CSV export
@@ -109,16 +109,34 @@ Open the pin and tap **📲 Share this pin**. Choose a shared word to lock it, o
 
 ---
 
-## Households: several names under one pin
+## Individuals and families under one pin
 
-One pin is one home, so one pin can hold the whole household.
+One pin is one building or place, so one pin can hold everyone living there. This suits apartments, condos, compounds and towers, where there may be a mix of single people and families.
 
-1. Open the pin and type the first name.
-2. Tap **＋ Add another name (same household)**. A new name box appears.
-3. Repeat for each person. Tap **✕** beside a name to remove it.
-4. Tap **Save**.
+For each person or group, first choose what it is:
 
-In All Records, the pin shows every name and a line such as *👥 3 people*. Search finds any name in the household. Old single-name records work exactly as before.
+- **＋ Individual** adds one person. Type the name.
+- **＋ Family** adds a family. Type the **family name** (for example *Dela Cruz*), then fill in the **members** underneath. Tap **＋ Add member** for each one.
+
+Then:
+
+1. Repeat as many times as you need. A pin can hold any mix, for example two individuals and three families.
+2. Tap **✕** beside any name, member or whole family to remove it.
+3. Tap **Save**. Empty boxes are ignored.
+
+Example of one pin (a small building):
+
+> Juan Reyes (individual)
+> **Dela Cruz family** — Maria, Pedro, Ana
+> **Santos family** — Liza
+> Mia (individual)
+
+In All Records, the pin shows everyone, plus a count such as *👥 2 individuals + 2 families (4 members)*. Search finds any individual, family name or member.
+
+Notes:
+- Pins saved earlier keep their names. A pin with one name opens as one individual, and a pin with several names opens as several individuals. You can change them to families any time.
+- The CSV export has a single **Name** column holding the full list, for example `Juan Reyes; Dela Cruz family (Maria, Pedro, Ana); Mia`.
+- When you share a pin by QR code, the names go as that same text, shortened to about 200 characters for very large buildings.
 
 ---
 
@@ -191,7 +209,16 @@ The app also has a built-in guide under **⋮ → How to use this app**.
 
 ---
 
-## What's new in 1.1.0
+## What's new in 1.2.0
+
+- **Individuals and families under one pin.** Choose *Individual* or *Family* for each entry. Families have a family name and their own members. Mix as many as you need under a single pin.
+
+### In 1.1.1
+
+- **Safer backup reminders.** Until you save your first backup, the reminder appears each time you open the app (with an **⏱ Auto-save** shortcut). After that it is limited to once a day. A one-time tip explains that records are kept inside the browser you use.
+- Added tips in the built-in guide about using the same browser every time.
+
+### In 1.1.0
 
 - **Version shown on the splash screen**, as small text at the bottom.
 - **All pins show on the map by default**, across every barangay, with show/hide controls by date and by location (including unknown) in All Records.
@@ -210,7 +237,7 @@ Existing records, photos and passphrases carry over unchanged.
 | "Map not loading" message | Check your signal, switch between street and satellite, or use saved offline maps |
 | House outlines will not appear | Connect to the internet, then tap **⋮ → Update house outlines** |
 | GPS says "Approximate" | Move to open sky and wait a few seconds |
-| Records look empty | Make sure you opened the usual app link. A different address (or a copy of the file) has separate, empty storage. Your records are still at the original link |
+| Records look empty | Your records are saved **inside the browser you used**. Open the app in the same browser as before (Brave, Chrome, Safari…), not from a link inside Messenger or Facebook, which opens in its own browser with empty storage. A different web address, or a copy of the file, is empty too. Your records are still in the original browser |
 | Still seeing the old version | Close the app fully and reopen it, then check the splash screen for "Version 1.1.0" |
 | Cannot unlock | Use the recovery code via *Forgot passphrase?* |
 | Pin is not on the map | Check All Records for hidden groups and tap **Show all pins** |
