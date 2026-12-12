@@ -1,6 +1,6 @@
 # Soulwinner — Rosario & Sison Map
 
-**Version 1.2.0**
+**Version 1.3.0**
 
 A phone-friendly visitation map for soulwinners. Drop pins on a map, record who you visited and how it went, keep Bible studies, prayer requests and finances in one place, and carry on working even when the signal is weak. All records stay **on your own phone, locked with your own passphrase**.
 
@@ -25,7 +25,7 @@ Most barangay borders (51 of 61) were traced from outline images, so they are cl
 6. [Backups and restoring](#backups-and-restoring)
 7. [Passphrase and recovery code](#passphrase-and-recovery-code)
 8. [Screen guide](#screen-guide)
-9. [What's new in 1.1.0](#whats-new-in-110)
+9. [What's new in 1.3.0](#whats-new-in-130)
 10. [Troubleshooting](#troubleshooting)
 11. [For whoever hosts the app (GitHub)](#for-whoever-hosts-the-app-github)
 
@@ -38,6 +38,8 @@ Most barangay borders (51 of 61) were traced from outline images, so they are cl
 - Barangay borders for Rosario and Sison, with a quick barangay picker and place search
 - House outlines you can tap to record a visit
 - Live GPS location with an accuracy readout
+- Heading-up map that turns to face your direction, with a lock-to-north button
+- Opens without internet after it has been loaded and unlocked once online
 - Offline maps you save ahead of time, for areas with poor signal
 
 **Visit records**
@@ -46,12 +48,13 @@ Most barangay borders (51 of 61) were traced from outline images, so they are cl
 - Name(s), date, notes and area or address
 - **Individuals and families under one pin**: a family has its own family name and members, for apartments, compounds and towers
 - Photos per pin (camera or gallery), with captions and a Street View link
+- **Re-pin**: drag a misplaced pin to the correct spot
 - "Add person (no pin yet)", then place the pin on the map later
 - Today's visits list, All Records with search, and CSV export
 
 **Ministry tools**
-- Bible Studies: next study date, lesson, notes, and a link back to the pin
-- Prayer requests: Praying or Answered, linked to a pin
+- Bible Studies: next study date, lesson, notes, and a link back to the pin. Tick **Candidate for Bible Study** on a pin to list it
+- Prayer requests: Praying or Answered, linked to a pin. Type into the **Prayer box** on a pin to save one
 - Finances: income and expenses in pesos
 - Soulwinner's Resource: Scripture reference sets (King James Version)
 - Emergency numbers for the Philippines, tap to call
@@ -87,6 +90,12 @@ Most barangay borders (51 of 61) were traced from outline images, so they are cl
 
 Choosing a status fills in today's date automatically if you have not set one.
 
+### Move a misplaced pin
+Open the pin and tap **✥ Re-pin**. Drag it, or tap the correct spot, then tap **Save here**. Re-pin works on dropped pins, not on house outlines.
+
+### Mark a Bible study candidate or a prayer request
+On the pin, tick **📖 Candidate for Bible Study** and it appears under **Bible Studies**. Type a request in the **🙏 Prayer box**, then tap outside the box, Save or Close. It appears under **Prayer**.
+
 ### Add photos
 Open a pin, then use **📷 Camera** or **🖼 Gallery**. Mark each photo as a house or a person and add a caption (for example "blue gate beside the store").
 
@@ -98,7 +107,11 @@ Open a pin, then use **📷 Camera** or **🖼 Gallery**. Mark each photo as a h
 ### Use GPS
 Tap **👨 Me**. The box shows GPS accuracy: *Good*, *Fair* or *Approximate*. For exact pins, stand near open sky. Tap **Me** again to turn it off.
 
+With **Me** on, the map turns to face your direction. Tap the round button on the right to switch between **AUTO** (turning) and **🔒 N** (north at the top). Dragging the map pauses the turning. If your location is no longer followed, tap **Me** to resume. On some phones you may be asked to allow motion and orientation access.
+
 ### Work offline
+**First time:** with internet on, open the app, unlock it and leave it open for half a minute. This saves a copy of the app on your phone. Check it by turning on airplane mode and opening the app again.
+
 Tap **Offline** before you go out and save the maps for your area. Saved maps show even with no signal. House outlines need internet the first time you download them for a barangay, then they are kept.
 
 ### Bible Studies, Prayer and Finances
@@ -197,6 +210,8 @@ Keep your passphrase and recovery code private. Anyone who has both, and your ph
 
 ## Screen guide
 
+**Right side:** round compass button (AUTO or 🔒 N)
+
 **Top bar:** barangay list · 🔎 Search · 🏷 Outlines (barangay borders) · 📋 All Records · 📖 Bible Studies · 🙏 Prayer · 💰 Finances · 👨 Me · Offline · 🔠 Button size · ⋮ Menu
 
 **Left buttons:** 👤 your photo and contact card · 📍 add a pin · 🗺 / 🛰 street or satellite · 🏠 house outlines · 💾 save backup
@@ -209,7 +224,14 @@ The app also has a built-in guide under **⋮ → How to use this app**.
 
 ---
 
-## What's new in 1.2.0
+## What's new in 1.3.0
+
+- **Re-pin** a misplaced pin by dragging it.
+- **Candidate for Bible Study** tick box and **Prayer box** on each pin.
+- **Heading-up map** with a lock-to-north button.
+- **Opens offline** more reliably, using `sw.js`.
+
+### In 1.2.0
 
 - **Individuals and families under one pin.** Choose *Individual* or *Family* for each entry. Families have a family name and their own members. Mix as many as you need under a single pin.
 
@@ -238,7 +260,9 @@ Existing records, photos and passphrases carry over unchanged.
 | House outlines will not appear | Connect to the internet, then tap **⋮ → Update house outlines** |
 | GPS says "Approximate" | Move to open sky and wait a few seconds |
 | Records look empty | Your records are saved **inside the browser you used**. Open the app in the same browser as before (Brave, Chrome, Safari…), not from a link inside Messenger or Facebook, which opens in its own browser with empty storage. A different web address, or a copy of the file, is empty too. Your records are still in the original browser |
-| Still seeing the old version | Close the app fully and reopen it, then check the splash screen for "Version 1.1.0" |
+| Still seeing the old version | Close the app fully and reopen it, then check the splash screen for "Version 1.3.0". On a slow connection, the update may appear the next time you open it |
+| App will not open without signal | Open it once with internet, unlock it, wait half a minute, then try again |
+| Map does not turn | Turn on **Me**, check that the button shows **AUTO**, and allow motion and orientation access |
 | Cannot unlock | Use the recovery code via *Forgot passphrase?* |
 | Pin is not on the map | Check All Records for hidden groups and tap **Show all pins** |
 
@@ -250,6 +274,7 @@ Existing records, photos and passphrases carry over unchanged.
 - **Always upload to the same address.** Records are stored per web address, so a different link means users start empty.
 - Each location has its own file (this one is Rosario & Sison). Do not swap files between locations.
 - After uploading, open the app on one phone and confirm the splash shows the new version.
-- If phones keep showing the old version, change the cache name or version inside `sw.js`.
+- `sw.js` loads the newest `index.html` when the connection is good and uses the saved copy when it is weak or gone. You do not need to edit it for app updates.
+- Protect the GitHub account with two-factor authentication. Anyone who can change these files can change the app on users' phones.
 - Best to update when few people are in the field, and ask users to save a backup first.
 - The app has no server of its own, so your records are never uploaded. Maps and house outlines are fetched from public map services when you are online.
