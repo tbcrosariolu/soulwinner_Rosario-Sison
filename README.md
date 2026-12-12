@@ -1,0 +1,228 @@
+# Soulwinner — Rosario & Sison Map
+
+**Version 1.1.0**
+
+A phone-friendly visitation map for soulwinners. Drop pins on a map, record who you visited and how it went, keep Bible studies, prayer requests and finances in one place, and carry on working even when the signal is weak. All records stay **on your own phone, locked with your own passphrase**.
+
+**Coverage**
+
+| Province | Municipality | Barangays |
+|---|---|---|
+| La Union | Rosario | 33 |
+| Pangasinan | Sison | 28 |
+
+Most barangay borders (51 of 61) were traced from outline images, so they are close but not survey-exact. Ten use official boundaries.
+
+---
+
+## Contents
+
+1. [Features](#features)
+2. [First-time setup](#first-time-setup)
+3. [Daily use](#daily-use)
+4. [Households: several names under one pin](#households-several-names-under-one-pin)
+5. [Showing and hiding pins](#showing-and-hiding-pins)
+6. [Backups and restoring](#backups-and-restoring)
+7. [Passphrase and recovery code](#passphrase-and-recovery-code)
+8. [Screen guide](#screen-guide)
+9. [What's new in 1.1.0](#whats-new-in-110)
+10. [Troubleshooting](#troubleshooting)
+11. [For whoever hosts the app (GitHub)](#for-whoever-hosts-the-app-github)
+
+---
+
+## Features
+
+**Mapping**
+- Satellite or street map, switchable with one tap
+- Barangay borders for Rosario and Sison, with a quick barangay picker and place search
+- House outlines you can tap to record a visit
+- Live GPS location with an accuracy readout
+- Offline maps you save ahead of time, for areas with poor signal
+
+**Visit records**
+- Drop a pin anywhere, or tap a house outline
+- Status: **Done**, **Follow-up**, **Not home**, **Hostile**, each with its own colour
+- Name(s), date, notes and area or address
+- **Several names under one pin** for a household, apartment or condo
+- Photos per pin (camera or gallery), with captions and a Street View link
+- "Add person (no pin yet)", then place the pin on the map later
+- Today's visits list, All Records with search, and CSV export
+
+**Ministry tools**
+- Bible Studies: next study date, lesson, notes, and a link back to the pin
+- Prayer requests: Praying or Answered, linked to a pin
+- Finances: income and expenses in pesos
+- Soulwinner's Resource: Scripture reference sets (King James Version)
+- Emergency numbers for the Philippines, tap to call
+
+**Sharing**
+- Share one pin as a QR code, optionally locked with a shared word, and receive pins the same way
+- Share your contact card with your photo
+
+**Safety of your data**
+- Everything is encrypted on the phone with your passphrase
+- Recovery code in case you forget the passphrase
+- Backup files, auto-save snapshots, and photo export
+
+---
+
+## First-time setup
+
+1. Open the app link in your phone's browser. You can add it to your home screen for easier access.
+2. **Create a passphrase** of at least 8 characters. Tick "Remember on this device" if you do not want to type it every time.
+3. **Save your recovery code.** Use Copy or Save as file, tick "I have saved my recovery code", then Continue. This code is the only way back in if you forget your passphrase.
+4. On the splash screen, tap anywhere or wait a few seconds.
+5. Enter your **name** (required), an optional contact number and a photo.
+
+---
+
+## Daily use
+
+### Visit a home
+1. Pick your barangay from the list at the top.
+2. Tap **📍** (left side), then tap the map where the home is. Or tap the **🏠** outlines and tap the house itself.
+3. Choose a status, type the name(s), set the date and add notes.
+4. Tap **Save**.
+
+Choosing a status fills in today's date automatically if you have not set one.
+
+### Add photos
+Open a pin, then use **📷 Camera** or **🖼 Gallery**. Mark each photo as a house or a person and add a caption (for example "blue gate beside the store").
+
+### Find your way back to someone
+- **All Records** lists everyone. Search by name, notes or barangay, and group by date, location or status.
+- Tap a record to jump to it on the map.
+- **🔎 Search** finds a barangay, sitio, street or place.
+
+### Use GPS
+Tap **👨 Me**. The box shows GPS accuracy: *Good*, *Fair* or *Approximate*. For exact pins, stand near open sky. Tap **Me** again to turn it off.
+
+### Work offline
+Tap **Offline** before you go out and save the maps for your area. Saved maps show even with no signal. House outlines need internet the first time you download them for a barangay, then they are kept.
+
+### Bible Studies, Prayer and Finances
+Use the top buttons. Each has its own search and **＋ New** button. A study or prayer request can be linked to a past pin, and **📍 Show pin on map** takes you there.
+
+### Share a pin
+Open the pin and tap **📲 Share this pin**. Choose a shared word to lock it, or share without protection. The other person opens **⋮ → Receive a pin** and scans the QR code or photographs it.
+
+---
+
+## Households: several names under one pin
+
+One pin is one home, so one pin can hold the whole household.
+
+1. Open the pin and type the first name.
+2. Tap **＋ Add another name (same household)**. A new name box appears.
+3. Repeat for each person. Tap **✕** beside a name to remove it.
+4. Tap **Save**.
+
+In All Records, the pin shows every name and a line such as *👥 3 people*. Search finds any name in the household. Old single-name records work exactly as before.
+
+---
+
+## Showing and hiding pins
+
+**By default, every pin from every barangay shows on the map.**
+
+To hide some of them:
+
+1. Open **📋 All Records**.
+2. Choose **By date** or **By location**.
+3. On any group heading, tap **👁 Pins shown** to hide that group's pins. It changes to **🚫 Pins hidden**. Tap it again to show them.
+4. The **No date** and **No location yet** groups cover records whose date or location is unknown.
+5. The line near the top shows how many pins are on the map, for example *Pins on map: 12 of 20*. Tap **Show all pins** to reset everything.
+
+Good to know:
+- Your hide choices are remembered on your phone.
+- A pin you add, save or open is shown again automatically, so a new pin never disappears.
+- These buttons affect dropped pins. House outlines you marked appear when you open that barangay.
+- Hiding only changes the map. Nothing is deleted.
+
+---
+
+## Backups and restoring
+
+Your records live **only on your phone**. If the browser data is cleared, the phone is lost or the app is removed, they can be lost too. Back up regularly.
+
+| To do this | Use |
+|---|---|
+| Save a backup file | **💾** on the map, or **⋮ → Export backup (JSON)** |
+| Save a spreadsheet copy | **⋮ → Export records (CSV)**, or the button in All Records |
+| Save photos | **⋮ → Export photos (backup)** |
+| Automatic backup files | **⋮ → Auto-save backup file…** |
+| Go back to an earlier snapshot | **⋮ → Restore from auto-save** |
+| Restore or merge records and photos | **⋮ → Import a backup file** |
+| Send everything to yourself | **⋮ → Send all data to email** |
+
+Notes:
+- A dot on the 💾 button means you have unsaved changes.
+- Importing **adds and updates** records. It keeps the newer version of anything that exists in both places.
+- Records and photos are backed up separately. Export both.
+- **Backup reminders appear at most once a day.** If you leave the page with unsaved changes, the browser also asks before closing.
+
+---
+
+## Passphrase and recovery code
+
+- **Wrong passphrase:** you get 5 tries, then a pause that grows longer, up to one hour.
+- **Forgot your passphrase:** tap *Forgot passphrase?*, enter your recovery code, then set a new passphrase.
+- **Change passphrase:** **⋮ → Change passphrase**.
+- **New recovery code:** **⋮ → New recovery code**. The old one stops working.
+- **Lock this phone:** **⋮ → Lock & forget this device** removes "remember on this device".
+- **Lost both passphrase and recovery code:** the records cannot be opened. The only option is to erase and start over, then import a backup file if you have one.
+
+Keep your passphrase and recovery code private. Anyone who has both, and your phone, can open your records.
+
+---
+
+## Screen guide
+
+**Top bar:** barangay list · 🔎 Search · 🏷 Outlines (barangay borders) · 📋 All Records · 📖 Bible Studies · 🙏 Prayer · 💰 Finances · 👨 Me · Offline · 🔠 Button size · ⋮ Menu
+
+**Left buttons:** 👤 your photo and contact card · 📍 add a pin · 🗺 / 🛰 street or satellite · 🏠 house outlines · 💾 save backup
+
+**Pin colours:** green = Done · light green = Follow-up · purple = Not home · red = Hostile · blue = no status yet
+
+**Menu (⋮):** How to use this app, Emergency numbers, Soulwinner's Resource, backup and restore tools, Share my contact, Receive a pin, Change passphrase, New recovery code, Lock & forget this device, My name, number & photo, Update house outlines.
+
+The app also has a built-in guide under **⋮ → How to use this app**.
+
+---
+
+## What's new in 1.1.0
+
+- **Version shown on the splash screen**, as small text at the bottom.
+- **All pins show on the map by default**, across every barangay, with show/hide controls by date and by location (including unknown) in All Records.
+- **Several names under one pin** for households, apartments and condos.
+- **Backup reminders limited to once a day**, plus the warning when leaving with unsaved changes.
+- A pin now keeps its own barangay when saved, even when you are viewing a different barangay.
+
+Existing records, photos and passphrases carry over unchanged.
+
+---
+
+## Troubleshooting
+
+| Problem | What to try |
+|---|---|
+| "Map not loading" message | Check your signal, switch between street and satellite, or use saved offline maps |
+| House outlines will not appear | Connect to the internet, then tap **⋮ → Update house outlines** |
+| GPS says "Approximate" | Move to open sky and wait a few seconds |
+| Records look empty | Make sure you opened the usual app link. A different address (or a copy of the file) has separate, empty storage. Your records are still at the original link |
+| Still seeing the old version | Close the app fully and reopen it, then check the splash screen for "Version 1.1.0" |
+| Cannot unlock | Use the recovery code via *Forgot passphrase?* |
+| Pin is not on the map | Check All Records for hidden groups and tap **Show all pins** |
+
+---
+
+## For whoever hosts the app (GitHub)
+
+- The app is a single `index.html` file, with `sw.js` alongside it for offline use.
+- **Always upload to the same address.** Records are stored per web address, so a different link means users start empty.
+- Each location has its own file (this one is Rosario & Sison). Do not swap files between locations.
+- After uploading, open the app on one phone and confirm the splash shows the new version.
+- If phones keep showing the old version, change the cache name or version inside `sw.js`.
+- Best to update when few people are in the field, and ask users to save a backup first.
+- The app has no server of its own, so your records are never uploaded. Maps and house outlines are fetched from public map services when you are online.
