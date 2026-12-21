@@ -15,6 +15,8 @@ A single-file (`index.html`) visit-tracking map for church soulwinning and follo
 ## Features
 
 - Pins and house marks with status, notes and photos; individuals and families
+- Visit dates lock once a record is saved
+- Link a visitor to an existing pin, with similar-name suggestions
 - All Records by date, location, status or visitors, with search and CSV export
 - Bible Studies, Prayer requests and Finances
 - Barangay outlines for Rosario and San Fernando City (La Union) and Sison (Pangasinan)
@@ -43,7 +45,7 @@ Tap 💾 often. Photos are exported separately (**⋮ → Export photos**). Rest
 
 ## Internet use
 
-Records can be viewed and edited offline once the app is open. Internet is needed to download map images and house outlines, and to search the map. Google Lens is a separate Google service.
+Records can be viewed and edited offline once the app is open. Internet is needed to download map images and house outlines, to search the map, and to identify pins outside the barangay outlines (the pin’s coordinates are sent to OpenStreetMap, and you confirm the label). Google Lens is a separate Google service.
 
 ## Privacy
 
